@@ -186,7 +186,7 @@
 							"value": "@variables('start_time')",
 							"type": "Expression"
 						},
-						"merge_keys": {
+						"merge_key": {
 							"value": "@coalesce(activity('Read Table Details').output.firstRow.merge_keys,'')",
 							"type": "Expression"
 						},
